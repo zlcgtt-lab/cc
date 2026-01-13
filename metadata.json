@@ -1,0 +1,5 @@
+{
+  "name": "Super Mario Odyssey: Gemini Edition",
+  "description": "A high-fidelity Super Mario clone built with React, featuring physics, enemies, power-ups, and AI-powered level insights.",
+  "requestFramePermissions": []
+}
